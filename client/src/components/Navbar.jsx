@@ -57,24 +57,32 @@ function Navbar() {
         />
 
         <div className="group relative">
-        
-      
-            <img
-            onClick={()=>token?null:navigate("/login")}
-              src={assets.profile_icon}
-              alt=""
-              className="w-5 cursor-pointer"
-            />
-          {/* dropdwon */}{
-            token&&(<div className="group-hover:block hidden absolute drop-menu right-0 pt-4">
-            <div className="flex flex-col gap-2 w-36 py-3 px-5 bg-black border rounded-2xl text-gray-500 ">
-              <p className="cursor-pointer hover:text-gray-300">My Profile</p>
-              <p onClick={()=>navigate("/orders")} className="cursor-pointer hover:text-gray-300">Order</p>
-              <p onClick={logout} className="cursor-pointer hover:text-gray-300">Logout</p>
+          <img
+            onClick={() => (token ? null : navigate("/login"))}
+            src={assets.profile_icon}
+            alt=""
+            className="w-5 cursor-pointer"
+          />
+          {/* dropdwon */}
+          {token && (
+            <div className="group-hover:block hidden absolute drop-menu right-0 pt-4">
+              <div className="flex flex-col gap-2 w-36 py-3 px-5 bg-black border rounded-2xl text-gray-500 ">
+                <p className="cursor-pointer hover:text-gray-300">My Profile</p>
+                <p
+                  onClick={() => navigate("/orders")}
+                  className="cursor-pointer hover:text-gray-300"
+                >
+                  Order
+                </p>
+                <p
+                  onClick={logout}
+                  className="cursor-pointer hover:text-gray-300"
+                >
+                  Logout
+                </p>
+              </div>
             </div>
-          </div>)
-          }
-          
+          )}
         </div>
 
         <Link to="/cart" className="relative">
@@ -137,6 +145,13 @@ function Navbar() {
               to="/contact"
             >
               CONTACT
+            </NavLink>
+            <NavLink
+              onClick={() => setVisible(false)}
+              className="py-2 pl-6 border border-gray-800 text-gray-400"
+              to="/orders"
+            >
+             ORDERS
             </NavLink>
           </div>
         </div>
