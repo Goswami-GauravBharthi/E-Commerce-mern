@@ -76,7 +76,7 @@ function Newsletter() {
           </span>
         </motion.h1>
         <motion.p
-          className="text-white text-sm mt-2"
+          className="text-white text-sm mt-2 mb-12"
           variants={sectionVariants}
         >
           Unlock all our free resources instantly.
@@ -84,7 +84,7 @@ function Newsletter() {
         <motion.div variants={sectionVariants}>
           <Link
             to={"/collection"}
-            className="px-12 py-2.5 mt-6 rounded-full text-sm border border-[#54487B] bg-gradient-to-r from-[#A992F2] to-[#DFAB9B] bg-clip-text text-transparent"
+            className="px-12 py-2.5  rounded-full text-sm border border-[#54487B] bg-gradient-to-r from-[#A992F2] to-[#DFAB9B] bg-clip-text text-transparent"
           >
             Get Started
           </Link>
